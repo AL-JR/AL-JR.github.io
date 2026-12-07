@@ -10,13 +10,14 @@ author_profile: true
 **Type:** Independent research, CASMI 2026 Kaggle competition  
 **Date:** Oct 2026 – Present  
 **Tools:** Python, PyTorch, RDKit  
-**Code:** Private until the competition closes in December 2026, then public
+**Code:** Private until the competition closes on December 14, 2026, then public
 
-The Dragon Hatchling (BDH) architecture was built for language modeling. I adapted it to read LC-MS/MS spectra and generate the molecule that produced them as a SMILES string, adding a Fourier-feature encoding for m/z values and an atom-level SMILES tokenizer.
+The Dragon Hatchling (BDH) architecture was built for language modeling. I adapted it to read LC-MS/MS spectra and generate the molecule that produced them as a SMILES string, with a Fourier-feature encoding for fragment masses, an atom-level SMILES tokenizer, and later a BDH encoder–decoder.
 
-- Built the data pipeline over about 960k spectra and split train and validation by molecule, not by spectrum. Each molecule has around 9 spectra, so a spectrum-level split would leak answers into validation.
-- Evaluation follows the competition metric (MRR@k on exact structure match) plus Tanimoto similarity. On held-out molecules, valid SMILES went from 11.5% to 96.5% and top-1 similarity went up about 15×.
-- When a training run stalled, I used overfit and spectrum-swap tests to trace it to a learning rate schedule that never annealed, not a bug. Ablations showed the model was limited by molecular diversity in the data, not by capacity.
+- Trained on the CASMI 2026 data (about 2.4M spectra from 275k molecules), split by molecule so the ~9 spectra per molecule can't leak answers into validation, plus a harder split of 500 molecules with no close training neighbor.
+- On 200 held-out molecules, valid SMILES went from 11.5% to about 97%, top-1 Tanimoto similarity from 0.014 to 0.293, and the exact structure now shows up in the top 10 for 11 of 200.
+- When an early run looked stuck, overfit and spectrum-swap tests showed the model and pipeline worked. The real causes were too little data seen and a learning rate that never annealed. A 4× smaller model that saw 4× more data fixed it.
+- Ran a same-size transformer control through the identical pipeline. BDH matched it on familiar chemistry but trailed on novel chemistry, at about 8× the training cost.
 
 All numbers are held-out validation results, not leaderboard scores.
 

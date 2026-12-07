@@ -22,8 +22,9 @@ Details and links on the [Projects]({{ base_path }}/projects/) page.
 
 * **Spectral Baby Dragon: Molecular Structures from Mass Spectra** (Oct 2026 – Present)
   * Adapted the Dragon Hatchling (BDH) architecture to generate SMILES from LC-MS/MS spectra for the CASMI 2026 Kaggle competition
-  * Molecule-level train/validation split over ~960k spectra; on held-out molecules, valid SMILES rose from 11.5% to 96.5%
-  * PyTorch, RDKit. Code goes public when the competition closes in December 2026
+  * Molecule-level and novel-chemistry splits over ~2.4M spectra; on 200 held-out molecules, valid SMILES rose from 11.5% to ~97% and top-1 Tanimoto from 0.014 to 0.293
+  * Same-size transformer control: parity on familiar chemistry, transformer ahead on novel chemistry
+  * PyTorch, RDKit. Code goes public when the competition closes on December 14, 2026
 * **AudiPaper: Research Paper to Audiobook** (2026)
   * FastAPI app that uses the Claude API to restructure papers into chapters and Coqui XTTS v2 to narrate them with voice cloning
   * Chapter navigation and M4B export with chapter markers via ffmpeg

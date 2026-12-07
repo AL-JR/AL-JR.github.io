@@ -78,7 +78,7 @@ PDF upload
 ## What I learned
 
 - **Rules weren't enough for structure, and an LLM was.** The rule-based parser failure is the main reason the Claude step exists.
-- **The slow part was the voice, not the LLM.** Speech synthesis dominates the runtime, which is why per-chapter caching mattered. [FILL IN: your measured time per chapter on your machine, if you have it]
+- **The slow part was the voice, not the LLM.** Speech synthesis dominates the runtime, which is why per-chapter caching mattered.
 - **A demo isn't a product.** Everything in the rebuild came from actually using it, not from the first build.
 
 ---
