@@ -20,6 +20,8 @@ The Dragon Hatchling (BDH) architecture was built for language modeling. I adapt
 
 All numbers are held-out validation results, not leaderboard scores.
 
+**[Read the full write-up: purpose, hypothesis, and progress →](/projects/spectral-baby-dragon/)**
+
 ---
 
 ## AudiPaper
@@ -37,6 +39,8 @@ Research papers aren't written to be listened to. AudiPaper extracts the text fr
 - Browser player with chapter navigation, plus M4B export with chapter markers through ffmpeg.
 - Users bring their own Anthropic API key per session.
 - A rebuild fixed blocking calls in the async server, added a lock around the shared TTS model, and added session cleanup so old audio doesn't pile up.
+
+**[Read the full story: from paper summarizer to audiobook →](/projects/audipaper/)**
 
 ---
 
@@ -65,4 +69,4 @@ Give Laila a YouTube link or a local video and it gives back the same video dubb
 
 A Streamlit app that takes a full biomedical paper and uses Claude to pull out the parts a researcher or clinician actually needs: objectives, methods, key findings, drug targets, and limitations.
 
-Building it showed me that the hard part was getting a paper into a form people could take in quickly. That idea became AudiPaper, which uses the same Claude-based restructuring step and turns the result into audio.
+Building it showed me that the hard part was getting a paper into a form people could take in quickly. That idea became [AudiPaper](/projects/audipaper/), which uses the same Claude-based restructuring step and turns the result into audio.

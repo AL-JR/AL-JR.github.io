@@ -34,8 +34,8 @@ My main research project right now is **Spectral Baby Dragon**. I'm adapting the
 
 | Project | Description | Year |
 |---|---|---|
-| [**Spectral Baby Dragon**](/projects/#spectral-baby-dragon) | Adapting the Dragon Hatchling (BDH) architecture to generate molecular structures (SMILES) from LC-MS/MS spectra | 2026 (Ongoing) |
-| [**AudiPaper**](/projects/#audipaper) | Turns research paper PDFs into narrated audiobooks with chapters and voice cloning (FastAPI, Claude API, XTTS v2) | 2026 |
+| [**Spectral Baby Dragon**](/projects/spectral-baby-dragon/) | Adapting the Dragon Hatchling (BDH) architecture to generate molecular structures (SMILES) from LC-MS/MS spectra | 2026 (Ongoing) |
+| [**AudiPaper**](/projects/audipaper/) | Turns research paper PDFs into narrated audiobooks with chapters and voice cloning (FastAPI, Claude API, XTTS v2) | 2026 |
 | [**Laila**](/projects/#laila) | Automated video dubbing: transcribes, translates, and re-voices video in the original speaker's voice | 2025 – 2026 |
 | [**Biomedical Paper Summarizer**](/projects/#biomedical-paper-summarizer) | Streamlit + Claude API app that pulls structured insights out of research papers. The starting point for AudiPaper | 2026 |
 
