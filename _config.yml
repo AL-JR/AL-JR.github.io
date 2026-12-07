@@ -7,10 +7,10 @@
 locale: "en-US"            # Main language/locale of the site
 site_theme: "default"      # Theme skin used by the site
 
-title: "Alberto Alcocer Jr | Data Science"   # Text shown in browser tab and SEO metadata
+title: "Alberto Alcocer Jr | Machine Learning"   # Text shown in browser tab and SEO metadata
 title_separator: "-"       # Separator used in page titles
 name: "AL-JR"         # Main name shown across the site
-description: "Academic portfolio and research in data science and machine learning"  # Short site description for search engines
+description: "Machine learning engineer working on molecular structure prediction, LLM tools, and speech pipelines"  # Short site description for search engines
 
 # -------------------------
 # GitHub Pages repository settings
@@ -34,9 +34,8 @@ repository: "AL-JR/AL-JR.github.io"
 author:
   avatar: "quetzalbirb.webp"    # Profile image file shown in the sidebar/profile area
   name: "Alberto Alcocer"
-  bio: "Data Science graduate student at University of Houston at Clear Lake "
-  location: "TX"
-  employer: "University of Houston-Clear Lake"
+  bio: "Machine learning engineer. M.S. Data Science student at UH–Clear Lake (May 2027)."
+  location: "Galveston, TX"
   email: "al.alcocer14@gmail.com"
 
   # Professional / academic links
@@ -104,6 +103,8 @@ include:
   - _pages                 # Ensure files in _pages are processed and published
 
 exclude:
+  - TUTORIAL_NOTES.md       # Class handout, not site content
+  - GITHUB_PAGES_SETUP_NOTEBOOK.md
   - node_modules           # Development dependencies, not needed for the live site
   - vendor                 # Bundler-generated files, not needed on GitHub Pages
   - Gemfile                # Local dependency file, not published as site content
@@ -119,6 +120,9 @@ timezone: "Etc/UTC"               # Site timezone used by Jekyll when processing
 # Plugins
 # -------------------------
 # Only keep plugins that are safe for GitHub Pages.
+atom_feed:
+  hide: true               # No blog, so no feed link in the footer
+
 plugins:
   - jekyll-feed            # Generates an RSS/Atom feed
   - jekyll-sitemap         # Generates sitemap.xml for search engines

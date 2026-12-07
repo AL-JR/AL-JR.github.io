@@ -12,21 +12,17 @@
 
 ## About Me
 
-I'm Alberto Alcocer Jr., a data scientist and bioinformatics researcher based in Houston, Texas.
+I'm Alberto Alcocer Jr., a machine learning engineer based in Galveston, Texas. I have a B.S. in Bioinformatics from St. Edward's University and I'm finishing an M.S. in Data Science at the University of Houston–Clear Lake (expected May 2027).
 
-I hold a B.S. in Bioinformatics from St. Edward's University and am currently pursuing an M.S. in Data Science at the University of Houston–Clear Lake (expected 2027).
-
-My background spans machine learning, bioinformatics, full-stack development, and cloud infrastructure — built across academic research, enterprise software, and technical support roles. I am particularly interested in applying transformer-based models and knowledge graph reasoning to biomedical problems, including relation extraction from scientific literature and drug repurposing.
-
-My current research focuses on reproducing and extending **iKraph** (Zhang et al., *Nature Machine Intelligence* 2025) — a biomedical knowledge graph system — using PubMedBERT for relation extraction and Probabilistic Semantic Reasoning for automated drug repurposing inference.
+Featured work: **Spectral Baby Dragon** (molecular structures from mass spectra with the Dragon Hatchling architecture), **AudiPaper** (research papers to narrated audiobooks), and **Laila** (video dubbing with voice cloning).
 
 ---
 
 ## What's on the Site
 
-- **About** — Background, skills, featured projects, and experience
-- **Projects** — Technical work in ML, bioinformatics, and AI
-- **CV** — Education, experience, and credentials
+- **About** (home page): Background, skills, featured projects, and experience
+- **Projects**: Spectral Baby Dragon, AudiPaper, Laila, and the Biomedical Paper Summarizer
+- **CV**: Education, experience, and credentials
 
 ---
 

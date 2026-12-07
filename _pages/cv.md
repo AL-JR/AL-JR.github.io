@@ -11,54 +11,56 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* **M.S. in Data Science**, University of Houston–Clear Lake, expected May 2027
+  * Coursework: Database Systems, Data Science, Applied Statistical Methods
+* **B.S. in Bioinformatics**, St. Edward's University, December 2018
+  * Coursework: Algorithms, Data Structures, Linear Algebra, Differential Equations, Applied Statistics, Biochemistry, Molecular Biology
+
+Projects
+======
+Details and links on the [Projects]({{ base_path }}/projects/) page.
+
+* **Spectral Baby Dragon: Molecular Structures from Mass Spectra** (Oct 2026 – Present)
+  * Adapted the Dragon Hatchling (BDH) architecture to generate SMILES from LC-MS/MS spectra for the CASMI 2026 Kaggle competition
+  * Molecule-level train/validation split over ~960k spectra; on held-out molecules, valid SMILES rose from 11.5% to 96.5%
+  * PyTorch, RDKit. Code goes public when the competition closes in December 2026
+* **AudiPaper: Research Paper to Audiobook** (2026)
+  * FastAPI app that uses the Claude API to restructure papers into chapters and Coqui XTTS v2 to narrate them with voice cloning
+  * Chapter navigation and M4B export with chapter markers via ffmpeg
+* **Laila: AI Video Dubbing and Voice Cloning** (Mar 2025 – Jan 2026)
+  * End-to-end pipeline: yt-dlp → ffmpeg → Whisper → MarianMT → XTTS v2 → dubbed .mp4 in the original speaker's voice
+* **Biomedical Paper Summarizer** (2026)
+  * Streamlit + Claude API app that extracts objectives, methods, findings, drug targets, and limitations from full papers
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* **Medical Records Retrieval Technician**, Advantmed (2024 – Present)
+  * Manage secure retrieval and transmission of Protected Health Information (PHI) across diverse EHR systems with strict data compliance
+  * Resolve data access and technical integration issues across clinical environments, maintaining audit trails and secure transmission protocols
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* **IT Support Technician**, University of Houston–Clear Lake (2025 – 2026)
+  * Troubleshot and resolved IT issues across campus systems, maintaining a 99% user satisfaction rating
+  * Supported faculty and staff on Linux/Unix and Windows environments
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
+* **Full-Stack Software Engineer**, Infosys (2022 – 2023)
+  * Developed in-house software using Java, Spring Boot, and SQL within a microservices, cloud-based architecture
+  * Built REST APIs and backend services; led a 4-person team that brought a password authentication system to production
+
+* **Senior IT Technician**, Dell Technologies (Jun 2019 – Jul 2020)
+  * Earned top performance scores for issue resolution and customer service across federal and commercial clients
+
+* **Bioinformatics Researcher**, St. Edward's University (Aug 2017 – Apr 2018)
+  * Built ML classifiers (SVM, Random Forest) to distinguish monocot and dicot plant species from metagenomic soil data
+  * Processed metagenomic datasets with Python, Pandas, and Bash; used k-fold cross-validation and hyperparameter tuning
+
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* **Languages:** Python, Java, SQL, Bash
+* **ML / DL:** PyTorch, scikit-learn, HuggingFace Transformers, RDKit
+* **LLMs & Speech:** Claude API, RAG, OpenAI Whisper, Coqui XTTS v2, MarianMT
+* **Backend:** FastAPI, Streamlit, Spring Boot, REST APIs
+* **Cloud & Tools:** AWS, Linux/Unix, Git, ffmpeg
 
-Publications
+Certifications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+* AWS Certified Cloud Practitioner
