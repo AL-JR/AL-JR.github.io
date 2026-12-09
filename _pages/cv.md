@@ -28,8 +28,9 @@ Details and links on the [Projects]({{ base_path }}/projects/) page.
 * **AudiPaper: Research Paper to Audiobook** (2026)
   * FastAPI app that uses the Claude API to restructure papers into chapters and Coqui XTTS v2 to narrate them with voice cloning
   * Chapter navigation and M4B export with chapter markers via ffmpeg
-* **Laila: AI Video Dubbing and Voice Cloning** (Mar 2025 – Jan 2026)
-  * End-to-end pipeline: yt-dlp → ffmpeg → Whisper → MarianMT → XTTS v2 → dubbed .mp4 in the original speaker's voice
+* **Laila: AI Video Dubbing and Voice Cloning** (Mar 2025 – May 2026)
+  * End-to-end pipeline: Demucs → Whisper → MarianMT → XTTS v2 → timed, mixed dub in the original speaker's voice
+  * Segment-level time-stretching for sync; multi-speaker mode with pyannote diarization and per-speaker voice cloning
 * **Biomedical Paper Summarizer** (2026)
   * Streamlit + Claude API app that extracts objectives, methods, findings, drug targets, and limitations from full papers
 
@@ -38,6 +39,7 @@ Work experience
 * **Medical Records Retrieval Technician**, Advantmed (2024 – Present)
   * Manage secure retrieval and transmission of Protected Health Information (PHI) across diverse EHR systems with strict data compliance
   * Resolve data access and technical integration issues across clinical environments, maintaining audit trails and secure transmission protocols
+  * Recognized as one of the fastest technicians in the company, processing up to 800 records in a single day
 
 * **IT Support Technician**, University of Houston–Clear Lake (2025 – 2026)
   * Troubleshot and resolved IT issues across campus systems, maintaining a 99% user satisfaction rating
@@ -48,7 +50,8 @@ Work experience
   * Built REST APIs and backend services; led a 4-person team that brought a password authentication system to production
 
 * **Senior IT Technician**, Dell Technologies (Jun 2019 – Jul 2020)
-  * Earned top performance scores for issue resolution and customer service across federal and commercial clients
+  * Achieved the highest performance metrics in the department's history, earning recognition from senior management
+  * Delivered technical support across federal and commercial clients in high-pressure environments
 
 * **Bioinformatics Researcher**, St. Edward's University (Aug 2017 – Apr 2018)
   * Built ML classifiers (SVM, Random Forest) to distinguish monocot and dicot plant species from metagenomic soil data

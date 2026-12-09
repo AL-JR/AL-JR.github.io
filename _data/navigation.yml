@@ -6,3 +6,17 @@ main:
 
   - title: "CV"
     url: /cv/
+
+# Sidebar menu shown on the Projects page and every project page
+projects:
+  - title: "Projects"
+    url: /projects/
+    children:
+      - title: "Spectral Baby Dragon"
+        url: /projects/spectral-baby-dragon/
+      - title: "AudiPaper"
+        url: /projects/audipaper/
+      - title: "Laila"
+        url: /projects/laila/
+      - title: "Biomedical Paper Summarizer"
+        url: /projects/#biomedical-paper-summarizer

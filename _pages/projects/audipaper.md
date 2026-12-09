@@ -2,14 +2,14 @@
 permalink: /projects/audipaper/
 title: "AudiPaper"
 author_profile: true
+sidebar:
+  nav: "projects"
 ---
 
 **Research paper PDF to narrated audiobook**  
 **Date:** 2026  
 **Tools:** Python, FastAPI, PyMuPDF, Claude API, Coqui XTTS v2, ffmpeg, HTML/JS  
 **Code:** Repository coming soon
-
-[← Back to Projects](/projects/)
 
 ---
 

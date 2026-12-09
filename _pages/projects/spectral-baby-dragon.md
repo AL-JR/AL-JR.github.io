@@ -2,6 +2,8 @@
 permalink: /projects/spectral-baby-dragon/
 title: "Spectral Baby Dragon"
 author_profile: true
+sidebar:
+  nav: "projects"
 ---
 
 **Molecular structures from mass spectra with the Dragon Hatchling architecture**  
@@ -9,8 +11,6 @@ author_profile: true
 **Date:** Oct 2026 – Present  
 **Tools:** Python, PyTorch, RDKit, Google Colab (T4 GPU)  
 **Code:** Private until the competition closes on December 14, 2026, then public
-
-[← Back to Projects](/projects/)
 
 ---
 

@@ -2,6 +2,8 @@
 permalink: /projects/
 title: "Projects"
 author_profile: true
+sidebar:
+  nav: "projects"
 ---
 
 ## Spectral Baby Dragon
@@ -49,14 +51,17 @@ Research papers aren't written to be listened to. AudiPaper extracts the text fr
 
 **AI video dubbing and voice cloning pipeline**  
 **Type:** Personal project  
-**Date:** Mar 2025 – Jan 2026  
-**Tools:** Python, PyTorch, OpenAI Whisper, HuggingFace MarianMT, Coqui XTTS v2, ffmpeg, yt-dlp  
+**Date:** Mar 2025 – May 2026  
+**Tools:** Python, PyTorch, OpenAI Whisper, HuggingFace MarianMT, Coqui XTTS v2, Demucs, pyannote.audio, ffmpeg, yt-dlp  
 **Code:** [github.com/AL-JR/laila](https://github.com/AL-JR/laila)
 
-Give Laila a YouTube link or a local video and it gives back the same video dubbed into another language, in the original speaker's voice.
+Give Laila a YouTube link or a local video and it gives back the same video dubbed into Spanish, in the original speaker's voice, with the background music kept.
 
-- Pipeline: download (yt-dlp) → extract audio (ffmpeg) → transcribe (Whisper) → translate (MarianMT, English to Spanish) → clone the voice and synthesize speech (XTTS v2) → merge back into an .mp4.
-- Voice cloning keeps the speaker sounding like themselves in the target language instead of a generic TTS voice.
+- Pipeline: separate vocals from background (Demucs) → transcribe into timed segments (Whisper) → translate each segment (MarianMT) → clone the voice and synthesize each line (XTTS v2) → time-stretch each clip to its original window → rebuild the timeline, mix the background back in, and merge into the video.
+- Builds the voice reference automatically from the speaker's longest clean segments instead of a hand-picked clip.
+- Multi-speaker mode: diarization with pyannote.audio, a cloned voice per speaker, and overlap handling when people talk over each other.
+
+**[Read the full story: from one long voiceover to a synced, multi-speaker dub →](/projects/laila/)**
 
 ---
 
